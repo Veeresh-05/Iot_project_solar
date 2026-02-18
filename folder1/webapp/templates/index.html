@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-header">
+    <h1>Dark Themed Flask Demo</h1>
+    <p>A simple modern dashboard layout running on your Raspberry Pi.</p>
+</section>
+
+
+
+<section class="panel">
+    <h2>Live Log (Demo)</h2>
+    <p class="hint">You can stream logs or status messages here.</p>
+    <div class="log-window">
+        <div>> Flask app started...</div>
+        <div>> Listening on port 80...</div>
+        <div>> Client connected from 130.1.99.111</div>
+        
+    </div>
+</section>
+
+<br>
+<div style="text-align:center; margin-bottom:20px;">
+    <img src="{{ url_for('static', filename='pika.png') }}" 
+         alt="Pika" 
+         style="max-width:460px; border-radius:14px; box-shadow:0 0 20px rgba(255,255,255,0.1);">
+</div>
+
+<br>
+<div style="text-align:center; margin-bottom:20px;">
+    <img src="{{ url_for('static', filename='solo.png') }}" 
+         alt="Pika" 
+         style="max-width:2500px; border-radius:14px; box-shadow:0 0 20px rgba(255,255,255,0.1);">
+</div>
+
+
+
+
+{% endblock %}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LED Control</title>
+    <style>
+        body {
+            background: #111;
+            color: #eee;
+            font-family: Arial;
+            text-align: center;
+            padding: 40px;
+        }
+        .status {
+            margin-top: 20px;
+            padding: 20px;
+            background: #222;
+            border-radius: 10px;
+            display: inline-block;
+            font-size: 20px;
+        }
+        a {
+            color: #0af;
+        }
+    </style>
+</head>
+<body>
+
+<h1>LED Control</h1>
+
+<p class="status">LED Status: <b>{{ ret }}</b></p>
+
+<br><br>
+
+<a href="/led_control?led=1">Turn ON</a> |
+<a href="/led_control?led=0">Turn OFF</a>
+
+</body>
+</html>
